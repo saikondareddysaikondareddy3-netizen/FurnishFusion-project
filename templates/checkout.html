@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FurnishFusion Checkout</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            padding: 30px;
+        }
+
+        .checkout-box {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        h1 {
+            color: #24352b;
+        }
+
+        button {
+            background: #24352b;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="checkout-box">
+        <h1>FurnishFusion</h1>
+        <h2>Checkout</h2>
+
+        {% for item in cart_items %}
+            <p>{{ item.name }} - ₹{{ item.price }} × {{ item.quantity }}</p>
+        {% endfor %}
+
+        <h3>Total Amount: ₹{{ total }}</h3>
+
+        <p>Thank you for shopping with FurnishFusion!</p>
+        <form action="{{ url_for('place_order') }}" method="POST">
+    <button type="submit">Place Order</button>
+</form>
+        <a href="{{ url_for('index') }}">Continue Shopping</a>
+    </div>
+</body>
+</html>

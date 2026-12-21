@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FurnishFusion - Home</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f2ed;
+        }
+
+        header {
+            background: #49372d;
+            color: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            color: #f5c98b;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 65px 20px;
+            background: #e8d8c5;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            color: #49372d;
+        }
+
+        .hero p {
+            margin: 15px;
+        }
+
+        .hero button, .product button {
+            padding: 12px 20px;
+            background: #49372d;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .products {
+            padding: 35px;
+            text-align: center;
+        }
+
+        .product-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .product {
+            background: white;
+            padding: 20px;
+            width: 260px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            transition: 0.3s;
+        }
+
+        .product:hover {
+            transform: translateY(-8px);
+        }
+
+        .product img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .product h3 {
+            margin-top: 12px;
+            color: #49372d;
+        }
+
+        .product p {
+            .product .description {
+    font-size: 14px;
+    font-weight: normal;
+    color: #666;
+    line-height: 1.5;
+}
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        .product button {
+            margin-top: 10px;
+        }
+
+        footer {
+            background: #49372d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>FurnishFusion</h2>
+    <nav>
+        <a href="/index">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="/cart">Cart</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Welcome to FurnishFusion</h1>
+    <p>Make Your Home Beautiful With Our Furniture</p>
+    <button onclick="location.href='#products'">Shop Now</button>
+</section>
+
+<section class="products" id="products">
+    <h2>Our Furniture Collection</h2>
+
+    <div class="product-list">
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600" alt="Modern Sofa">
+            <h3>Modern Sofa</h3>
+            <p>₹15,000</p>
+            <p class="description">
+    <p class="description">
+    Modern and comfortable sofa to make your living room beautiful.
+</p>
+            <form action="/add_to_cart" method="POST">
+                <input type="hidden" name="product_id" value="sofa">
+                <button type="submit">Add to Cart</button>
+            </form>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1503602642458-232111445657?w=600" alt="Wooden Chair">
+            <h3>Wooden Chair</h3>
+            <p>₹3,000</p>
+            <p>Comfortable and stylish wooden chair for your home.</p>
+            <form action="/add_to_cart" method="POST">
+                <input type="hidden" name="product_id" value="chair">
+                <button type="submit">Add to Cart</button>
+            </form>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=600" alt="Dining Table">
+            <h3>Dining Table</h3>
+            <p>₹8,000</p>
+            <form action="/add_to_cart" method="POST">
+                <input type="hidden" name="product_id" value="table">
+                <button type="submit">Add to Cart</button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<section class="products" id="about">
+    <h2>About FurnishFusion</h2>
+    <p>We provide beautiful and comfortable furniture for your home.</p>
+</section>
+
+<footer id="contact">
+    <p>Contact: FurnishFusion</p>
+    <p>© 2026 FurnishFusion</p>
+</footer>
+
+</body>
+</html>
